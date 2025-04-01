@@ -3,3 +3,5 @@ Pour + d'infos, envoyez un message dans le discord [https://discord.com/sWg385fN
 Créer une issue (problème) si vous voulez : 
 * Déclarer un bug
 * Proposer une feature
+* Autre chose où un label correspond
+Pour de l'aide a propo des issues, rendez-vous sur le discord
