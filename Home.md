@@ -1,5 +1,5 @@
 ```diff
-- █ SYSTEM FAILURE INITIATED █
+- # █ SYSTEM FAILURE INITIATED █
 - 
 - > ALERT: UNRECOVERABLE WRITE ERROR
 - > LOCATION: /var/lib/github/wiki_cache
