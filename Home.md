@@ -1,5 +1,5 @@
 # Hello ! Welcome to the wiki of MinheurModding Bits'n'Bobs !
-For more infos, please contact us on [discord](https://discord.com/invite/sWg385fNdZ)
+For more infos, please contact us on [discord](https://discord.gg/rBQ3NUaGat)
 Create an issue if you want to : 
 * Report a bug
 * Ask for a new feature to add
