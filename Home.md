@@ -1,4 +1,4 @@
-# Hello ! Welcome to the wiki of MinheurModding Bits'n'Bobs !
+# Go away, flee here There are only traitors
 For more infos, please contact us on [discord](https://discord.gg/rBQ3NUaGat)
 Create an issue if you want to : 
 * Report a bug
